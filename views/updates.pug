@@ -1,0 +1,20 @@
+doctype html
+html
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1")
+    title= title
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    main.container
+      h1 Add a New Pet
+      form(action="/update-cobj", method="POST")
+        label(for="name") Name
+        input#name(type="text", name="name", required)
+        label(for="breed") Breed
+        input#breed(type="text", name="breed", required)
+        label(for="age") Age
+        input#age(type="number", name="age", min="0", required)
+        button.button(type="submit") Add Pet
+      p
+        a(href="/") Return to the homepage
